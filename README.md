@@ -1,5 +1,10 @@
 # Daily User Stats
 
+## January 2027
+| Date       | Users |
+|------------|-------|
+| 2027-01-01 | 1 |
+
 ## December 2026
 | Date       | Users |
 |------------|-------|
